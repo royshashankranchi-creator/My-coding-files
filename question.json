@@ -1,0 +1,20 @@
+[
+     {
+       "question":" What is the full form of CPU ?",
+        "answer": "central processing unit" 
+     },
+     {
+        "question":" What is the full form of GPU ?",
+        "answer":"graphic processing unit" 
+     },
+     {
+    
+        "question":" What is the full form of RAM ?",
+        "answer":"random acess memory"
+     },
+     {
+        "question" :" What is the full form of ROM ?",
+        "answer": "read only memory"
+     }
+    
+]
